@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Luis E. Telemaco Márquez, Senior Forward Deployed Engineer</title>
+<meta name="description" content="I put AI into production with the clients who use it. A portfolio told as a pirate voyage, in English and Spanish.">
+<link rel="canonical" href="https://telemacolab.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:url" content="https://telemacolab.github.io/">
+<meta property="og:title" content="Luis E. Telemaco Márquez, Senior Forward Deployed Engineer"><meta property="og:description" content="I put AI into production with the clients who use it. A portfolio told as a pirate voyage, in English and Spanish.">
+<meta property="og:image" content="https://telemacolab.github.io/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--paper:light-dark(#f8e9c4,#2a2018);--pink:light-dark(#3d2412,#f6e7c6);
+--sky1:light-dark(#2fa9e8,#0b1440);--sky2:light-dark(#bdeeff,#3b3f8f);--sun:light-dark(#fff3b0,#f4f1d8);--cloud:light-dark(#fff,#5a62ad);
+--far:light-dark(#7cc6dd,#2b347c);--sea1:light-dark(#1a9cc4,#1c3f86);--sea2:light-dark(#0b7fa8,#123069);--sea3:light-dark(#075f86,#0b1f4c);
+--foam:light-dark(#d8f7ff,#8fb4ec);--bg:light-dark(#fff,#0e1533);--ink:light-dark(#14213d,#f1f4ff);--soft:light-dark(#47536e,#b9c3e6);
+--gold:light-dark(#ffcb2d,#f0b429);--red:#d92b2b;--dark:#14213d;--head:"Dela Gothic One","Arial Black",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.6 "M PLUS Rounded 1c",system-ui,sans-serif;overflow-x:clip}
+svg{display:block;max-width:100%}
+h1,h2,h3,p,ul{margin:0}
+h2{font:400 clamp(32px,4.6vw,52px)/1.08 var(--head);text-wrap:balance}
+h3{font:400 clamp(21px,2.3vw,27px)/1.2 var(--head);text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(5vw,18px)}
+.band{padding-block:clamp(56px,8vw,104px);position:relative}
+.lead{max-width:60ch;margin-top:14px;font-size:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 22px;border-radius:12px;border:3px solid var(--dark);background:var(--gold);color:var(--dark);font:800 16px/1.2 "M PLUS Rounded 1c",sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 5px 0 var(--dark)}
+.btn:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--dark)}.btn:active{transform:translateY(5px);box-shadow:none}
+.btn.w{background:#fff}
+
+header{position:sticky;top:0;z-index:20;background:var(--dark);color:#fff}
+header .wrap{display:flex;align-items:center;gap:22px;min-height:64px}
+header a{text-decoration:none;font-weight:700;white-space:nowrap;min-height:44px;display:flex;align-items:center;gap:10px}
+header .me{margin-right:auto}header .me svg{width:42px;height:42px}
+header .go:hover{text-decoration:underline;text-underline-offset:6px}
+#lang{min-width:46px;min-height:44px;padding:0 10px;border:2px solid #fff;border-radius:10px;background:none;color:#fff;font:800 15px/1 "M PLUS Rounded 1c",sans-serif;cursor:pointer}#lang:hover{background:#ffffff22}
+:root[lang=es] .poster .wd{font-size:50px}
+@media(min-width:761px){#treasure h2{max-width:calc(100% - 290px)}}
+#case,#log{background:var(--paper);color:var(--pink)}
+.cs,.log,.code{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(28px,4vw,56px);margin-top:40px}
+.cs.two,.log{grid-template-columns:repeat(2,minmax(0,1fr))}.log .big{grid-column:1/-1}.log .big div{columns:2;column-gap:clamp(28px,4vw,56px)}.log .big p{break-inside:avoid;margin-bottom:12px}
+.cs h3,.log h3,.code h3{margin-bottom:8px}
+.cs article,.log article{border-top:4px solid currentColor;padding-top:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px 6px;align-items:center;margin:6px 0 14px;font-weight:800}
+.chips span{border:3px solid currentColor;border-radius:99px;padding:3px 13px}
+.row{display:flex;align-items:center;gap:12px;font-weight:800;margin:4px 0 14px}
+.row span{max-width:8em;line-height:1.3}.row i{flex:none;height:36px;border-radius:6px;background:currentColor;width:calc(100% - 8.5em)}.row i.w{background:#d92b2b;width:calc((100% - 8.5em)/3)}
+.loot a{display:inline-flex;align-items:center;min-height:44px;font-weight:800;text-underline-offset:4px}
+#code{background:var(--sea3);color:#fff}
+.code svg{width:60px;height:60px;margin-bottom:10px}.code .helm{width:100%;max-width:210px;height:auto;margin:auto;align-self:center}
+@media(max-width:1040px){header .go{display:none}}
+header .qv{background:var(--gold);color:var(--dark);padding:0 16px;border-radius:10px}
+
+#top{position:relative;overflow:hidden;background:linear-gradient(var(--sky1),var(--sky2) 78%);isolation:isolate}
+#scene{position:absolute;inset:0;width:100%;height:100%;z-index:-2;max-width:none}
+.wave{position:absolute;left:0;width:126%;max-width:none;bottom:0;z-index:-1;animation:wv 12s linear infinite}
+.wave.b{height:190px;--w:-16.6667%}.wave.f{height:92px;z-index:2;pointer-events:none;--w:-20%;animation-duration:7s;animation-direction:reverse}
+.hero{display:grid;grid-template-columns:minmax(0,390px) minmax(0,1fr);gap:clamp(24px,5vw,72px);padding-block:44px 0;align-items:start}
+.pw{position:relative;z-index:3;margin-bottom:64px}.poster{position:relative;background:linear-gradient(135deg,#f8e8be,#e8cb8c);color:#3d2412;padding:18px 22px 22px;text-align:center;transform:rotate(-2deg);animation:slam .5s cubic-bezier(.3,1.5,.5,1) both;clip-path:polygon(0 1%,9% 0,22% .8%,41% 0,63% .9%,84% 0,100% .7%,99.2% 18%,100% 37%,99% 61%,100% 82%,99.3% 100%,77% 99.2%,58% 100%,36% 99.1%,14% 100%,.6% 99.3%,0 74%,.9% 49%,0 25%)}
+.poster *{font-family:"Alfa Slab One",Georgia,serif;font-weight:400}
+.poster .wd{font-size:clamp(46px,14vw,62px);line-height:1;letter-spacing:.03em}
+.poster .pic{border:5px solid #3d2412;margin:8px 0 12px;background:linear-gradient(#58bfe8,#c9f0fb)}
+.poster .pic svg{width:100%;height:225px}
+.poster h1{font-size:clamp(27px,7.4vw,34px);line-height:1.08;text-wrap:balance}
+.poster .role{font-size:17px;line-height:1.3;margin-top:8px}
+.poster .bty{border-top:3px solid #3d2412;margin-top:12px;padding-top:8px;font-size:clamp(34px,10vw,46px);line-height:1.1}
+.poster small{display:block;font:700 14px/1.35 "M PLUS Rounded 1c",sans-serif}
+.pitch{color:light-dark(#0c1c3f,#fff);padding-top:14px}
+.pitch p{font:400 clamp(24px,3.1vw,38px)/1.22 var(--head);text-wrap:balance;max-width:19em}
+.acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px}
+.shipbox{position:relative;margin:8px auto 34px;max-width:560px}
+#rk svg{width:100%;overflow:visible;animation:bob 4.4s ease-in-out infinite alternate;transform-origin:50% 88%}
+.shipbox button{position:absolute;right:0;bottom:-22px;z-index:4}
+
+@keyframes bob{from{transform:translateY(-3px) rotate(1.3deg)}to{transform:translateY(7px) rotate(-1.5deg)}}
+@keyframes drift{to{transform:translateX(60px)}}
+.cl{animation:drift 26s ease-in-out infinite alternate}
+
+#treasure{background:var(--gold);color:var(--dark)}
+.loot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,5vw,64px) clamp(28px,5vw,72px);margin-top:44px}
+.loot article{border-top:4px solid var(--dark);padding-top:18px;scroll-margin-top:84px}
+.loot .n{font:400 clamp(50px,7vw,88px)/1 var(--head);color:#b81f1f;letter-spacing:-.02em}
+.loot .cap{font-weight:800;margin:4px 0 16px}
+.loot h3{margin-bottom:8px}.loot p+p{margin-top:10px}
+.loot .t{font-weight:700;font-size:15px}
+.chest{position:absolute;right:max(5vw,18px);top:42px;width:clamp(120px,19vw,250px)}
+
+#voyage{background:var(--sea2);color:#fff;overflow:hidden}
+.edge{position:absolute;left:0;top:-1px;width:100%;height:34px;max-width:none}
+#chart{position:relative;margin-top:36px}
+#route{position:absolute;inset:0;width:100%;height:100%;max-width:none;pointer-events:none;overflow:visible}
+#boat{position:absolute;left:0;top:0;width:104px;margin:-78px 0 0 -52px;pointer-events:none;z-index:2;transform-origin:50% 80%}
+.stop{display:grid;grid-template-columns:minmax(0,1fr) 130px minmax(0,1.15fr);align-items:center;padding-block:30px;scroll-margin-top:76px}
+.stop>svg{grid-area:1/1;width:100%;max-width:430px;justify-self:end}
+.stop>div{grid-area:1/3}
+.stop:nth-of-type(even){grid-template-columns:minmax(0,1.15fr) 130px minmax(0,1fr)}
+.stop:nth-of-type(even)>svg{grid-area:1/3;justify-self:start}.stop:nth-of-type(even)>div{grid-area:1/1}
+.stop .d{font-weight:800;color:#ffd95c}.stop .co{font-weight:700;margin:3px 0 10px}
+.stop ul{padding-left:1.15em}.stop li{margin-top:7px}.stop li::marker{color:#ffd95c}
+
+.fruits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 40px;margin-top:40px}
+.fruits svg{width:170px;height:170px;margin-left:-12px;transform-origin:52% 10%;animation:sway 3.2s ease-in-out infinite alternate}
+.fruits article:nth-child(2n) svg{animation-delay:-1.3s}.fruits article:nth-child(3n) svg{animation-delay:-2.2s}.fruits article:hover svg{animation:jig .6s}
+.fruits p{margin-top:6px}.fruits .k{font-weight:800}.fruits a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:4px}
+.soft{color:var(--soft)}
+.papers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;margin-top:22px}
+.papers div{display:flex;gap:14px;align-items:center}.papers svg{flex:none;width:64px;height:64px}.papers b{display:block;font-weight:800;line-height:1.3}
+.sub{margin-top:64px}
+
+#crew{background:var(--red);color:#fff;overflow:hidden}
+#crew .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center}
+#crew .mail{font:800 clamp(18px,2.6vw,26px)/1.3 "M PLUS Rounded 1c",sans-serif;margin-top:22px;overflow-wrap:anywhere}
+#crew svg{width:100%;max-width:390px;margin:auto}
+footer{background:var(--dark);color:#d5dcf2;font-size:15px}
+footer .wrap{padding-block:26px;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+
+#quick{max-width:900px;margin:auto;padding:44px 18px 80px}
+#quick h1{font:800 clamp(30px,5vw,42px)/1.1 "M PLUS Rounded 1c",sans-serif}
+#quick h2{font:800 23px/1.2 "M PLUS Rounded 1c",sans-serif;border-bottom:2px solid var(--ink);padding-bottom:6px;margin:36px 0 14px}
+#quick h3{font:800 18px/1.35 "M PLUS Rounded 1c",sans-serif}
+#quick .r{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 20px;margin-top:20px}
+#quick ul{padding-left:1.2em;margin-top:6px}#quick li{margin-top:4px}
+#quick .btn{margin-top:20px}
+
+
+@keyframes wv{to{transform:translateX(var(--w))}}
+@keyframes slam{from{transform:rotate(10deg) scale(1.8);opacity:0}50%{opacity:1}to{transform:rotate(-2deg) scale(1)}}
+.lines{position:absolute;inset:-35%;z-index:-1;border-radius:50%;pointer-events:none;opacity:0;background:repeating-conic-gradient(#fff 0 1.5deg,#0000 1.5deg 8deg);-webkit-mask:radial-gradient(closest-side,#0000 44%,#000 46%,#0000 100%);mask:radial-gradient(closest-side,#0000 44%,#000 46%,#0000 100%);animation:lines .9s .3s}
+@keyframes lines{0%{opacity:0;transform:scale(.7)}20%{opacity:.9}100%{opacity:0;transform:scale(1.15)}}
+.sfx{position:absolute;z-index:5;font:400 clamp(44px,7vw,76px)/1 var(--head);color:var(--gold);-webkit-text-stroke:2px var(--dark);text-shadow:4px 4px 0 var(--dark);pointer-events:none;opacity:0;white-space:nowrap}
+#don{right:max(-70px,-5vw);top:-26px;font-size:clamp(40px,5.5vw,64px)}#boom{left:26%;top:24%;font-size:clamp(40px,6vw,66px)}
+.poster .my{display:none}.myth .poster .my{display:block}.myth .poster .nm{display:none}
+.gulls{position:absolute;left:0;top:8px;width:130px;z-index:-1;animation:fly 40s -14s linear infinite}
+.gulls path{fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;transform-box:fill-box;transform-origin:50% 100%;animation:flap .45s ease-in-out infinite alternate}
+@keyframes fly{from{transform:translateX(-140px)}to{transform:translateX(100vw)}}@keyframes flap{to{transform:scaleY(.3)}}
+.fl{transform-box:fill-box;transform-origin:0 50%;animation:fl 1s ease-in-out infinite alternate}
+@keyframes fl{from{transform:skewY(-5deg)}to{transform:skewY(6deg) scaleX(.92)}}
+.sac{transform-box:fill-box;transform-origin:30% 25%;transform:scale(.55);animation:sac 7s infinite}@keyframes sac{0%,74%,100%{transform:scale(.55)}78%{transform:scale(1.05)}83%{transform:scale(.7)}89%{transform:scale(1.3)}96%{transform:scale(.6)}}
+#coqui{right:-3%;top:40%;font-size:clamp(17px,2.4vw,26px);color:#fff;transform:rotate(7deg);animation:cq 7s infinite}@keyframes cq{0%,76%,100%{opacity:0}79%,95%{opacity:1}}
+.pv{display:var(--pv,inline)}.lw,.gk{display:var(--gk,none)}
+#ball,.puff,#flash,#splash{position:absolute;left:78%;top:67%;pointer-events:none;opacity:0}
+#ball i{display:block;width:18px;height:18px;margin:-9px;border-radius:50%;background:var(--dark)}
+.puff{width:34px;height:34px;margin:-17px;border-radius:50%;background:#fff}
+#flash{width:70px;margin:-35px}#splash{width:64px;margin:-40px 0 0 -32px;transform-origin:50% 100%}
+.tw{transform-box:fill-box;transform-origin:center;animation:tw 1.8s ease-in-out infinite}@keyframes tw{0%,100%{transform:scale(0)}50%{transform:scale(1)}}
+@keyframes sway{from{transform:rotate(-3.5deg)}to{transform:rotate(3.5deg)}}
+@keyframes jig{30%{transform:scale(1.14,.88)}55%{transform:scale(.93,1.1)}80%{transform:scale(1.04,.97)}}
+#owl{cursor:pointer;transition:transform .2s}#owl:hover{transform:translateY(-4px)}
+.den{position:relative;width:100%;max-width:380px;margin:auto}.den svg{transform-origin:50% 100%;animation:ring 4.2s infinite}
+@keyframes ring{0%,58%,88%,100%{transform:none}62%,70%,78%{transform:rotate(-2.5deg) translateY(-5px)}66%,74%,82%{transform:rotate(2.5deg)}}
+#puru{left:0;top:-6%;font-size:clamp(20px,3vw,30px);color:#fff;transform:rotate(-7deg);animation:puru 4.2s infinite}
+@keyframes puru{0%,58%,90%,100%{opacity:0}62%,84%{opacity:1}}
+:root.myth{--sky1:#2b1a52;--sky2:#f29a5a;--sun:#ffd9a0;--cloud:#f7b7a3;--far:#7a3f6e;--sea1:#7a1f4d;--sea2:#5c1440;--foam:#f3c6d8;--pv:none;--gk:inline}
+.myth .pitch{color:#fff}.myth .gulls path{stroke:#fff}
+@media(max-width:900px){.cs,.log{grid-template-columns:minmax(0,1fr)}:root[lang=es] .poster .wd{font-size:40px}.fruits,.code{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hero{grid-template-columns:minmax(0,310px) minmax(0,1fr);gap:28px}.poster .wd{font-size:47px}.poster .pic svg{height:180px}.poster h1{font-size:27px}.poster .bty{font-size:38px}}
+@media(max-width:760px){
+.stop,.stop:nth-of-type(even){grid-template-columns:56px minmax(0,1fr);gap:0 10px}
+.stop>svg,.stop:nth-of-type(even)>svg{grid-area:1/2;justify-self:start;max-width:290px}
+.stop>div,.stop:nth-of-type(even)>div{grid-area:2/2}
+#boat{width:66px;margin:-50px 0 0 -33px}
+.papers{grid-template-columns:1fr}.chest{position:static;margin-bottom:18px}}
+@media(max-width:480px){header .wrap{gap:10px}header .me span{display:none}}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr)}.pw{max-width:350px;width:100%;margin:0 auto 12px}.loot,.fruits,#crew .wrap,.cs,.cs.two,.log,.code{grid-template-columns:minmax(0,1fr)}.log .big div{columns:1}.code .helm{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="gs" x1="0" x2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e6dcc4"/></linearGradient>
+<linearGradient id="gh" x2="0" y2="1"><stop stop-color="#c9702d"/><stop offset="1" stop-color="#7c3a1c"/></linearGradient>
+<symbol id="flag" viewBox="0 0 200 200">
+ <g fill="none" stroke-linejoin="round" stroke-linecap="round"><path id="br" d="M46 78 14 118 46 158M154 78l32 40-32 40" stroke="#14213d" stroke-width="22"/><path d="M46 78 14 118 46 158M154 78l32 40-32 40" stroke="#fff" stroke-width="12"/></g>
+ <path d="M100 66c-32 0-48 22-48 49 0 17 8 28 20 34v17c0 8 5 12 12 12h32c7 0 12-4 12-12v-17c12-6 20-17 20-34 0-27-16-49-48-49z" fill="#fff" stroke="#14213d" stroke-width="5"/>
+ <path d="M128 70c14 10 20 26 20 45 0 17-8 28-20 34v17c0 8-5 12-12 12h-10c14-22 26-60 22-108z" fill="#d9dfec"/>
+ <ellipse cx="80" cy="119" rx="13" ry="15" fill="#14213d"/><ellipse cx="120" cy="119" rx="13" ry="15" fill="#14213d"/><path d="M100 134l-6 11h12z" fill="#14213d"/>
+ <path d="M72 153h56M86 154v22M100 154v22M114 154v22" stroke="#14213d" stroke-width="4"/>
+ <g class="pv">
+ <path d="M22 88l8-14C46 62 72 56 100 56s54 6 70 18l8 14-13-3-3 10-11-8-5 10-10-9-7 9-10-9-8 9-11-9-11 9-8-9-10 9-7-9-10 9-5-10-11 8-3-10z" fill="#ffd257" stroke="#14213d" stroke-width="5" stroke-linejoin="round"/>
+ <path d="M60 66c2-30 16-46 40-46s38 16 40 46c-22-6-58-6-80 0z" fill="#ffe08a" stroke="#14213d" stroke-width="5"/><path d="M61 62l3-18c22-6 52-6 72 0l3 18c-22-6-56-6-78 0z" fill="#1769d1"/><path d="M100 38l3 7.500 8 .5-6 5 2 8-7-4.500-7 4.500 2-8-6-5 8-.5z" fill="#fff"/>
+ <path d="M34 76l26-8M166 76l-26-8M72 38l12-10" stroke="#c98a1d" stroke-width="3" stroke-linecap="round"/>
+</g>
+ <g class="lw" fill="#e2b93b" stroke="#14213d" stroke-width="3"><ellipse cx="44.2" cy="123.9" rx="13" ry="6" transform="rotate(-130 44.2 123.9)"/><ellipse cx="43.3" cy="106.0" rx="13" ry="6" transform="rotate(-112 43.3 106.0)"/><ellipse cx="47.9" cy="88.8" rx="13" ry="6" transform="rotate(-94 47.9 88.8)"/><ellipse cx="57.6" cy="73.9" rx="13" ry="6" transform="rotate(-76 57.6 73.9)"/><ellipse cx="71.5" cy="62.6" rx="13" ry="6" transform="rotate(-58 71.5 62.6)"/><ellipse cx="87.2" cy="56.5" rx="13" ry="6" transform="rotate(-41 87.2 56.5)"/><g transform="translate(200 0) scale(-1 1)"><ellipse cx="44.2" cy="123.9" rx="13" ry="6" transform="rotate(-130 44.2 123.9)"/><ellipse cx="43.3" cy="106.0" rx="13" ry="6" transform="rotate(-112 43.3 106.0)"/><ellipse cx="47.9" cy="88.8" rx="13" ry="6" transform="rotate(-94 47.9 88.8)"/><ellipse cx="57.6" cy="73.9" rx="13" ry="6" transform="rotate(-76 57.6 73.9)"/><ellipse cx="71.5" cy="62.6" rx="13" ry="6" transform="rotate(-58 71.5 62.6)"/><ellipse cx="87.2" cy="56.5" rx="13" ry="6" transform="rotate(-41 87.2 56.5)"/></g></g>
+</symbol>
+<symbol id="ship" viewBox="0 0 640 560">
+ <path d="M205 46v364M385 12v406" stroke="#5d2c16" stroke-width="16" stroke-linecap="round"/>
+ <g transform="translate(389 12)"><g class="fl"><path d="M0 0h96v60H0z" fill="#e0242b"/><path d="M0 12h96v12H0zM0 36h96v12H0z" fill="#fff"/><path d="M0 0l46 30L0 60z" fill="#1554b8"/><path d="M15.0 21.0 17.1 27.1 23.6 27.2 18.4 31.1 20.3 37.3 15.0 33.6 9.7 37.3 11.6 31.1 6.4 27.2 12.9 27.1z" fill="#fff"/><path d="M0 0h96v60H0z" fill="none" stroke="#14213d" stroke-width="3"/></g></g><g transform="translate(209 48)"><g class="fl"><path d="M0 0h78v48H0z" fill="#1554b8"/><path d="M0 16h78v16H0z" fill="#fff"/><path d="M39 18.500l6 10.500H33z" fill="#f0b429" stroke="#1f7a4d" stroke-width="1.5"/><path d="M0 0h78v48H0z" fill="none" stroke="#14213d" stroke-width="3"/></g></g>
+ <path d="M357 96h56l-7 30h-42z" fill="#8a431f"/>
+ <path d="M385 128 560 372M205 120 62 370" stroke="#5d2c16" stroke-width="4"/>
+ <path d="M270 136h232c34 62 32 150-6 218-70-24-160-24-226 0 32-70 32-150 0-218z" fill="url(#gs)" stroke="#14213d" stroke-width="5"/>
+ <path d="M462 136h40c34 62 32 150-6 218l-34-9c30-66 30-146 0-209z" fill="#cfc29f" opacity=".75"/>
+ <path class="gk" d="M282 154v-10h10v7h-5v-3M297 154v-10h10v7h-5v-3M312 154v-10h10v7h-5v-3M327 154v-10h10v7h-5v-3M342 154v-10h10v7h-5v-3M357 154v-10h10v7h-5v-3M372 154v-10h10v7h-5v-3M387 154v-10h10v7h-5v-3M402 154v-10h10v7h-5v-3M417 154v-10h10v7h-5v-3M432 154v-10h10v7h-5v-3M447 154v-10h10v7h-5v-3M462 154v-10h10v7h-5v-3M477 154v-10h10v7h-5v-3M276 157h222" fill="none" stroke="#1554b8" stroke-width="2.5"/>
+ <use href="#flag" x="312" y="158" width="160" height="160"/>
+ <path d="M118 146h150c24 58 22 132-4 192-46-18-106-18-150 0 24-62 26-130 4-192z" fill="#d92b2b" stroke="#14213d" stroke-width="5"/>
+ <path d="M142 146h26c22 58 22 124 0 182l-28 3c22-60 24-126 2-185zM212 146h28c22 58 20 126-4 183l-26-3c22-56 24-122 2-180z" fill="#fff"/>
+ <path d="M258 136h256M106 146h176" stroke="#5d2c16" stroke-width="11" stroke-linecap="round"/>
+ <g transform="translate(378 98) scale(-1 1)"><path d="M-12-6-34 32M-8-2l-16 40" stroke="#1bb5c9" stroke-width="4" stroke-linecap="round"/><g fill="#1bb5c9" stroke="#14213d" stroke-width="2.5"><ellipse cx="-35" cy="35" rx="5" ry="8" transform="rotate(30 -35 35)"/><ellipse cx="-25" cy="41" rx="5" ry="8" transform="rotate(22 -25 41)"/></g>
+ <path d="M-14-4c-4-16 8-28 22-26 12 2 16 14 10 24-6 10-26 12-32 2z" fill="#3fae6a" stroke="#14213d" stroke-width="3"/><path d="M-6-4c2-9 10-13 19-11-2 9-10 13-19 11z" fill="#e58a3c"/>
+ <circle cx="12" cy="-32" r="11" fill="#3fae6a" stroke="#14213d" stroke-width="3"/><path d="M3-37q9-8 18 0" stroke="#35d6e8" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M6-31h12" stroke="#14213d" stroke-width="5" stroke-linecap="round"/><circle cx="14" cy="-31" r="2" fill="#fff"/><path d="M22-33l13 3-13 4z" fill="#14213d"/></g>
+ <path d="M436 406l-5-17 64-21 7 15z" fill="#14213d"/><path d="M493 365l10 22" stroke="#ffcb2d" stroke-width="5" stroke-linecap="round"/><circle cx="448" cy="406" r="10" fill="#5d2c16" stroke="#14213d" stroke-width="3"/>
+ <path d="M50 372h92v40h330c40 0 70-10 98-32 2 74-50 132-128 146H166C96 516 52 454 50 372z" fill="url(#gh)" stroke="#14213d" stroke-width="5" stroke-linejoin="round"/>
+ <path d="M52 398c100 38 390 40 512 8M66 450c110 26 370 28 474 0" fill="none" stroke="#5d2c16" stroke-width="4"/>
+ <path d="M51 384c100 36 400 38 518 6l1-12c-28 22-58 33-98 33H142v-39H50z" fill="#ffcb2d" stroke="#14213d" stroke-width="4"/>
+ <path d="M66 388v-26h60v26" fill="none" stroke="#14213d" stroke-width="5"/>
+ <text x="84" y="437" font-family="Alfa Slab One,Georgia,serif" font-size="17" fill="#ffcb2d">ODISEA</text>
+ <g fill="#14213d" stroke="#ffcb2d" stroke-width="5"><circle cx="190" cy="446" r="15"/><circle cx="270" cy="450" r="15"/><circle cx="350" cy="450" r="15"/><circle cx="430" cy="446" r="15"/></g>
+ <!-- coqui figurehead: brown tree frog, gold eyes, eye stripe, toe pads, singing throat -->
+ <path d="M530 372c-22 4-30 30-12 44l34 2c16-10 14-40-22-46z" fill="#a06c38" stroke="#14213d" stroke-width="5" stroke-linejoin="round"/>
+ <g fill="#e6bd7c" stroke="#14213d" stroke-width="3"><circle cx="508" cy="416" r="6"/><circle cx="518" cy="423" r="6"/><circle cx="530" cy="425" r="6"/></g>
+ <path d="M524 400c-4-34 20-62 56-62 30 0 44 20 40 44-4 22-26 30-54 32-20 2-38-2-42-14z" fill="#bd8648" stroke="#14213d" stroke-width="5"/>
+ <path d="M538 366c8-10 20-16 34-16M534 384c6-6 12-8 20-8" stroke="#8a5a2b" stroke-width="4" fill="none" stroke-linecap="round"/>
+ <circle class="sac" cx="606" cy="377" r="16" fill="#f6e7c0" stroke="#14213d" stroke-width="4"/>
+ <circle cx="606" cy="311" r="11" fill="#e8b923" stroke="#14213d" stroke-width="5"/>
+ <path d="M548 344c0-22 18-36 42-36 14 0 30 6 44 20 8 8 6 20-6 24-22 8-50 10-66 4-10-4-14-8-14-12z" fill="#bd8648" stroke="#14213d" stroke-width="5" stroke-linejoin="round"/>
+ <path d="M554 338c22-7 50-8 78-3" stroke="#6b4423" stroke-width="6" fill="none" stroke-linecap="round"/>
+ <circle cx="582" cy="316" r="15" fill="#e8b923" stroke="#14213d" stroke-width="5"/><ellipse cx="584" cy="316" rx="9" ry="5.500" fill="#14213d"/><circle cx="579" cy="311" r="2.500" fill="#fff"/>
+ <path d="M588 349c16 2 32 0 43-6" fill="none" stroke="#14213d" stroke-width="4" stroke-linecap="round"/><circle cx="628" cy="330" r="1.800" fill="#14213d"/>
+ <path d="M562 386c-4 14-10 26-17 38" stroke="#14213d" stroke-width="14" stroke-linecap="round"/><path d="M562 386c-4 14-10 26-17 38" stroke="#bd8648" stroke-width="6" stroke-linecap="round"/>
+ <g fill="#e6bd7c" stroke="#14213d" stroke-width="3"><circle cx="535" cy="427" r="6"/><circle cx="545" cy="432" r="6"/><circle cx="556" cy="428" r="6"/></g>
+</symbol>
+<symbol id="palm" viewBox="0 0 90 130"><path d="M44 128c-4-34-2-60 8-88" fill="none" stroke="#8a5a2b" stroke-width="9" stroke-linecap="round"/><path d="M52 40C38 20 18 22 6 40c16-6 30-6 46 0zM52 40c-22-2-36 12-36 34 10-16 20-26 36-34zM52 40c0-20 16-32 34-24-14 4-24 12-34 24zM52 40c20-8 36 4 36 26-10-14-20-22-36-26zM52 40c10 10 12 26 4 40-6-14-8-26-4-40z" fill="#1f9d5b"/><circle cx="48" cy="46" r="6" fill="#7c3a1c"/></symbol>
+<symbol id="isle" viewBox="0 0 360 260"><ellipse cx="180" cy="216" rx="176" ry="34" fill="#4fc3dc" opacity=".6"/><ellipse cx="180" cy="210" rx="158" ry="29" fill="#e2b866"/><ellipse cx="172" cy="203" rx="150" ry="26" fill="#ffe2a0"/><path d="M52 202c14-46 62-62 128-62s112 18 128 60c-50 20-200 22-256 2z" fill="#36b56a"/><path d="M232 146c44 10 68 28 76 54-28 11-78 16-128 16 40-14 60-38 52-70z" fill="#238a52"/></symbol>
+</defs></svg>
+
+<header><div class="wrap"><a class="me" href="#top"><svg aria-hidden="true"><use href="#flag"/></svg><span>Luis Telemaco</span></a>
+<a class="go" href="#treasure" data-es="Tesoro">Treasure</a><a class="go" href="#voyage" data-es="Travesía">Voyage</a><a class="go" href="#powers" data-es="Poderes">Powers</a><a class="go" href="#log" data-es="Bitácora">Logbook</a><a class="go" href="#crew" data-es="Contacto">Contact</a>
+<button id="lang" type="button">ES</button><a class="qv" id="qv" href="#quick-view">Quick view</a></div></header>
+
+<main id="adventure">
+<section id="top">
+<svg id="scene" viewBox="0 0 1400 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+ <circle cx="985" cy="500" r="215" fill="var(--sun)" opacity=".25"/><circle cx="985" cy="500" r="150" fill="var(--sun)"/>
+ <g class="cl" fill="var(--cloud)"><path d="M40 250c0-34 38-46 60-30 10-44 84-50 102-6 34-18 72 2 70 36z" opacity=".9"/><path d="M700 330c4-44 50-56 78-32 16-60 112-62 130 0 40-20 86-4 90 32z" opacity=".8"/><path d="M1180 420c0-40 46-56 76-34 18-46 98-40 104 34z"/><path d="M480 120c4-26 34-34 52-18 14-36 74-34 82 18z" opacity=".7"/></g>
+ <path d="M-20 660c60-30 90-110 150-120 50-6 70 60 120 70 60 12 80-50 130-40s90 80 160 90zM960 660c50-20 60-160 130-180 60-14 70 90 130 100 70 10 100-30 200 80z" fill="var(--far)"/>
+ <path d="M392 660 536 488q24-12 48 0l150 172z" fill="var(--far)"/><path class="cl" d="M520 470c0-16 18-20 28-10 6-16 34-12 34 10z" fill="var(--cloud)" opacity=".75"/>
+</svg>
+<svg class="gulls" viewBox="0 0 130 50" aria-hidden="true"><path d="M8 22q9-11 16 0q7-11 16 0"/><path d="M62 38q6-8 11 0q5-8 11 0" style="animation-delay:-.2s"/><path d="M92 12q6-8 11 0q5-8 11 0" style="animation-delay:-.35s"/></svg>
+<svg class="wave b" viewBox="0 0 1200 190" preserveAspectRatio="none" aria-hidden="true"><path d="M0 24q50-24 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0V190H0z" fill="var(--sea1)"/><path d="M30 74h40M120 102h62M230 74h40M320 102h62M430 74h40M520 102h62M630 74h40M720 102h62M830 74h40M920 102h62M1030 74h40M1120 102h62" stroke="var(--foam)" stroke-width="4" stroke-linecap="round" opacity=".7"/></svg>
+<div class="wrap hero">
+ <div class="pw"><i class="lines"></i><div class="poster"><p class="wd" data-es="SE BUSCA">WANTED</p>
+  <div class="pic"><svg role="img" data-es-label="Bandera pirata: una calavera con pava puertorriqueña entre dos corchetes de código" aria-label="Pirate flag: a skull in a Puerto Rican pava straw hat between two code brackets"><use href="#flag"/></svg></div>
+  <h1><span class="nm">Luis E. Telemaco Márquez</span><span class="my">Loudovikos Telemachus</span></h1><p class="role">Senior Forward Deployed Engineer</p>
+  <p class="bty">50,000+</p><small data-es="nodos trazados en grafos de conocimiento de código">nodes charted in knowledge graphs of code</small><small class="my" style="margin-top:8px" data-es="Λουδοβίκος Τηλέμαχος. En la Odisea, Telémaco zarpa con Méntor como guía.">Λουδοβίκος Τηλέμαχος. In the Odyssey, Telemachus sails out with Mentor as his guide.</small></div><b class="sfx" id="don" aria-hidden="true">ドン!!</b></div>
+ <div><div class="pitch"><p data-es="Llevo la IA a producción junto a los clientes que la usan, desde la primera reunión hasta la entrega.">I put AI into production with the clients who use it, from first meeting to handover.</p>
+  <div class="acts"><a class="btn" href="#treasure" data-es="Ver el trabajo">See the work</a><a class="btn w" href="#crew" data-es="Contáctame">Contact me</a></div></div>
+  <div class="shipbox"><div id="rk"><svg viewBox="0 0 640 560" role="img" data-es-label="Un barco pirata llamado Odisea con las banderas de Puerto Rico y El Salvador, un coquí de mascarón y un torogoz en la cofa" aria-label="A pirate ship named Odisea flying the flags of Puerto Rico and El Salvador, with a coquí frog figurehead and a torogoz bird in the crow’s nest"><use href="#ship"/></svg></div><i id="ball"><i></i></i><i class="puff"></i><i class="puff"></i><i class="puff"></i><svg id="flash" viewBox="-30 -30 60 60" aria-hidden="true"><path d="M0-28 7-9 27-12 12 2 22 22 2 12-12 26-10 6-28 0-9-8-16-24z" fill="#fff3b0" stroke="#ff8a3c" stroke-width="4"/></svg><svg id="splash" viewBox="0 0 60 40" aria-hidden="true"><path d="M4 40q4-30 12-12q4-34 14-10q6-30 13 0q8-18 13 22z" fill="var(--foam)"/></svg><b class="sfx" id="boom" aria-hidden="true">BOOM!</b><b class="sfx" id="coqui" aria-hidden="true">¡CO-QUÍ!</b><button class="btn w" id="fire" type="button" data-es="Disparar cañón">Fire cannon</button></div></div>
+</div>
+<svg class="wave f" viewBox="0 0 1200 92" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30q60-34 120 0t120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0V92H0z" fill="var(--foam)"/><path d="M0 38q60-34 120 0t120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0V92H0z" fill="var(--sea2)"/></svg>
+</section>
+
+<section id="treasure" class="band"><div class="wrap">
+ <svg class="chest" viewBox="0 0 260 200" aria-hidden="true"><path d="M30 92C24 34 60 14 130 14s106 20 100 78z" fill="#a4521f" stroke="#14213d" stroke-width="6"/><path d="M44 92c-2-36 26-52 86-52s88 16 86 52z" fill="#14213d"/><g fill="#fff0a6" stroke="#14213d" stroke-width="4"><circle cx="80" cy="86" r="20"/><circle cx="120" cy="74" r="22"/><circle cx="162" cy="82" r="21"/><circle cx="195" cy="92" r="17"/></g><path d="M112 88l18-20 20 20-20 24z" fill="#d92b2b" stroke="#14213d" stroke-width="4"/><path d="M22 96h216v84c0 6-4 10-10 10H32c-6 0-10-4-10-10z" fill="#c9702d" stroke="#14213d" stroke-width="6"/><path d="M190 99h45v80c0 5-3 8-8 8h-37z" fill="#8a431f"/><path d="M58 96v94M202 96v94" stroke="#14213d" stroke-width="12"/><path d="M108 90h44v44l-22 14-22-14z" fill="#ffcb2d" stroke="#14213d" stroke-width="5"/><circle cx="130" cy="114" r="6" fill="#14213d"/><g fill="#fff"><g transform="translate(64 44)"><path class="tw" d="M0-11q2 9 11 11q-9 2-11 11q-2-9-11-11q9-2 11-11z"/></g><g transform="translate(206 60)"><path class="tw" d="M0-11q2 9 11 11q-9 2-11 11q-2-9-11-11q9-2 11-11z" style="animation-delay:-.6s"/></g><g transform="translate(140 34) scale(.7)"><path class="tw" d="M0-11q2 9 11 11q-9 2-11 11q-2-9-11-11q9-2 11-11z" style="animation-delay:-1.2s"/></g></g></svg>
+ <h2 data-es="Tesoros dignos de desenterrar">Treasure worth digging up</h2><p class="lead" data-es="Cuatro soluciones de mi trabajo en Xtillion.">Four builds from my work at Xtillion.</p><div class="loot" id="loot"></div></div></section>
+
+<section id="case" class="band"><div class="wrap">
+ <h2 data-es="La historia completa de un tesoro">The full story of one treasure</h2>
+ <p class="lead" data-es="El flujo de trabajo de IA de principio a fin: cómo un proceso manual de revisión se convirtió en un flujo de trabajo en el que el equipo del cliente confía.">The end-to-end AI workflow: how a manual review process became a workflow the client’s team trusts.</p>
+ <div class="cs two">
+  <article><h3 data-es="El problema">The problem</h3><div class="chips"><span data-es="Revisar">Review</span><i aria-hidden="true">→</i><span data-es="Documentar">Document</span><i aria-hidden="true">→</i><span data-es="Evaluar">Evaluate</span><i aria-hidden="true">→</i><span data-es="Aclarar">Clarify</span><i aria-hidden="true">→</i><span data-es="Decidir">Decide</span></div><p data-es="Cada caso pasaba por estos pasos a mano, lo que tomaba horas y a veces días.">Every case went through these steps by hand, which took hours and sometimes days.</p></article>
+  <article><h3 data-es="El resultado">The result</h3><p data-es="A mano">By hand</p><div class="row"><i></i><span data-es="horas o días por caso">hours or days per case</span></div><p data-es="Con el flujo de trabajo">With the workflow</p><div class="row"><i class="w"></i><span data-es="3× más rápido, medido por el cliente">3× faster, measured by the client</span></div></article>
+ </div>
+ <div class="cs">
+  <article><h3 data-es="La decisión">The choice</h3><p data-es="La primera idea fue dejar que la IA lo hiciera todo. En su lugar, elegimos un flujo de trabajo determinista con etapas asistidas por IA. Así mantuvimos los costos lo más bajos posible y las reglas lo bastante genéricas para reutilizarlas.">The first idea was to let AI do everything. We chose a deterministic workflow with AI-assisted stages instead. That kept costs as low as possible and the rules generic enough to reuse.</p></article>
+  <article><h3 data-es="Lo que salió mal">What went wrong</h3><p data-es="Algunos casos límite nunca se nos mostraron ni estaban documentados, así que los descubrimos durante las pruebas. Detectarlos ahí redujo los resultados incorrectos en producción. Documentamos cada escenario que fuimos aprendiendo.">Some edge cases were never shown to us or documented, so we found them in testing. Catching them there reduced incorrect outcomes in production. We documented every scenario we learned about.</p></article>
+  <article><h3 data-es="Ganarse la confianza">Earning trust</h3><p data-es="Hicimos rondas de QA con el equipo del cliente hasta obtener su visto bueno, y demostramos una precisión del 98%.">We ran QA rounds with the client’s team until they gave the go-ahead, and showed 98% accuracy.</p></article>
+ </div></div></section>
+
+<section id="voyage" class="band"><svg class="edge" viewBox="0 0 1200 34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1200V14q-50 28-100 0t-100 0-100 0-100 0-100 0-100 0-100 0-100 0-100 0-100 0-100 0-100 0z" fill="var(--paper)"/></svg>
+ <div class="wrap"><h2 data-es="La travesía hasta ahora">The voyage so far</h2><p class="lead" data-es="De un salón de clases en San Juan a liderar proyectos de IA. Desplázate para navegar.">From a San Juan classroom to leading AI projects. Scroll to sail.</p>
+ <div id="chart"><svg id="route" aria-hidden="true"><defs><clipPath id="done"><rect id="dr" x="-50" y="0" width="9999" height="0"/></clipPath></defs><path id="p1" fill="none" stroke="#7fd4ec" stroke-width="4" stroke-dasharray="3 14" stroke-linecap="round"/><path id="p2" clip-path="url(#done)" fill="none" stroke="#ffd95c" stroke-width="6" stroke-dasharray="16 12" stroke-linecap="round"/></svg>
+ <svg id="boat" viewBox="0 0 640 560" aria-hidden="true"><use href="#ship"/></svg></div></div></section>
+
+<section id="powers" class="band"><div class="wrap"><h2 data-es="Poderes, y dónde los gané">Powers, and where I earned them</h2><p class="lead soft" data-es="En las leyendas de piratas, una fruta extraña te da un poder extraño. Estos tomaron más tiempo.">In pirate legend, a strange fruit gives you one strange power. These took longer.</p><div class="fruits" id="fruits"></div>
+ <h3 class="sub" data-es="Certificaciones">Certifications</h3><div class="papers" id="papers"></div></div></section>
+
+<section id="code" class="band"><div class="wrap">
+ <h2 data-es="El código con el que navego">The code I sail by</h2>
+ <p class="lead" data-es="Cómo trabajo con los clientes, desde la primera conversación hasta la entrega.">How I work with clients, from the first conversation to the handover.</p>
+ <div class="code"><article><svg viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-30 32 32)"><rect x="4" y="24" width="22" height="16" rx="3" fill="#ffcb2d" stroke="#14213d" stroke-width="4"/><rect x="26" y="21" width="18" height="22" rx="3" fill="#c9702d" stroke="#14213d" stroke-width="4"/><rect x="44" y="18" width="14" height="28" rx="3" fill="#ffcb2d" stroke="#14213d" stroke-width="4"/></g></svg><h3 data-es="Entender antes de construir">Understand before building</h3><p data-es="Antes de escribir código, hablo con el cliente sobre el problema de negocio y las personas que usarán la solución, para tener claro el alcance. Pienso en los casos límite desde temprano para que lo que construyamos se pueda reutilizar.">Before writing any code, I talk with the client about the business problem and the people who will use the solution, so the scope is clear. I think about edge cases early so that what we build can be reused.</p></article><article><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 14l17-6 18 6 17-6v42l-17 6-18-6-17 6z" fill="#f8e9c4" stroke="#14213d" stroke-width="4" stroke-linejoin="round"/><path d="M14 42q8-12 16-4t10-8" fill="none" stroke="#14213d" stroke-width="3" stroke-dasharray="2 5" stroke-linecap="round"/><path d="M42 18l8 8m0-8l-8 8" stroke="#d92b2b" stroke-width="4" stroke-linecap="round"/></svg><h3 data-es="Revisar el mapa completo">Check the whole map</h3><p data-es="En un proyecto nos propusimos automatizar una sola parte de un flujo de trabajo. Cubría la mayoría de los escenarios, pero ese enfoque nos desvió y tuvimos que volver por el resto. Probamos y reforzamos la lógica para cubrir todos los escenarios, salvo las excepciones que acordamos con el cliente que requerirían intervención humana.">On one project we set out to automate a single part of a workflow. It covered most scenarios, but that framing misled us and we had to go back for the rest. We tested and hardened the logic to support every scenario, apart from the exceptions we agreed with the client would need a person.</p></article><article><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="#ffcb2d" stroke="#14213d" stroke-width="4"><ellipse cx="24" cy="46" rx="16" ry="7"/><ellipse cx="24" cy="36" rx="16" ry="7"/><ellipse cx="24" cy="26" rx="16" ry="7"/><ellipse cx="44" cy="50" rx="14" ry="6"/><ellipse cx="44" cy="41" rx="14" ry="6"/></g></svg><h3 data-es="Explicar las decisiones como costos">Explain trade-offs as cost</h3><p data-es="Explico las decisiones técnicas en términos de carga operacional: el personal o el costo que implica cada opción. Me apego a los hechos y uso presentaciones y diagramas para que todos puedan seguir la conversación.">I describe technical trade-offs as operational burden: the staffing or cost each option brings. I stick to the facts and use presentations and diagrams so everyone can follow.</p></article><article><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M28 30l26 26M44 46l8-8M50 52l6-6" stroke="#14213d" stroke-width="10" stroke-linecap="round"/><path d="M28 30l26 26M44 46l8-8M50 52l6-6" stroke="#ffcb2d" stroke-width="4" stroke-linecap="round"/><circle cx="20" cy="22" r="13" fill="#ffcb2d" stroke="#14213d" stroke-width="4"/><circle cx="20" cy="22" r="4" fill="#14213d"/></svg><h3 data-es="Entregar el timón">Hand over the helm</h3><p data-es="Una entrega incluye documentación, diagramas, manuales de usuario, documentación de API y guías de configuración para los equipos de operaciones. Hacemos sesiones de transferencia de conocimiento y nos retiramos de forma gradual, para que el equipo del cliente trabaje con nosotros mientras toma el control.">A handover includes documentation, diagrams, user manuals, API documentation and configuration guides for operations teams. We hold knowledge-transfer sessions and phase out slowly, so the client’s team can work with us while they ramp up.</p></article><article><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="#fff" stroke="#14213d" stroke-width="4"/><path d="M32 11l8 21-8 21-8-21z" fill="#d92b2b" stroke="#14213d" stroke-width="3" stroke-linejoin="round"/><path d="M24 32h16l-8 21z" fill="#14213d"/><circle cx="32" cy="32" r="3.500" fill="#ffcb2d"/></svg><h3 data-es="Disentir y luego alinearse">Dissent, then align</h3><p data-es="Comparto mi opinión y ofrezco opciones, porque así llegamos a la mejor solución. Una vez dicho eso, nos alineamos con el equipo del cliente.">I share my view and offer options, because that is how we reach the better solution. Once that is said, we align with the client’s team.</p></article><svg class="helm" viewBox="0 0 200 200" aria-hidden="true"><path d="M100 100L192.0 100.0M100 100L165.1 165.1M100 100L100.0 192.0M100 100L34.9 165.1M100 100L8.0 100.0M100 100L34.9 34.9M100 100L100.0 8.0M100 100L165.1 34.9" stroke="#14213d" stroke-width="20" stroke-linecap="round"/><path d="M100 100L192.0 100.0M100 100L165.1 165.1M100 100L100.0 192.0M100 100L34.9 165.1M100 100L8.0 100.0M100 100L34.9 34.9M100 100L100.0 8.0M100 100L165.1 34.9" stroke="#a4521f" stroke-width="11" stroke-linecap="round"/><circle cx="100" cy="100" r="60" fill="none" stroke="#14213d" stroke-width="24"/><circle cx="100" cy="100" r="60" fill="none" stroke="#c9702d" stroke-width="14"/><circle cx="100" cy="100" r="20" fill="#ffcb2d" stroke="#14213d" stroke-width="6"/></svg></div></div></section>
+
+<section id="log" class="band"><div class="wrap">
+ <svg class="chest" style="width:clamp(84px,11vw,140px)" viewBox="0 0 120 120" aria-hidden="true"><path d="M70 78h40l-4 34H74z" fill="#14213d"/><path d="M66 74h48v10H66z" fill="#5d2c16" stroke="#14213d" stroke-width="4"/><path d="M102 8C62 12 32 42 26 90l14-10c6-10 12-16 22-20-6 0-10-2-12-4 16-2 28-8 36-18-8 2-14 0-16-2 14-6 26-16 32-28z" fill="#fff" stroke="#14213d" stroke-width="4" stroke-linejoin="round"/><path d="M28 88C46 58 68 34 98 12" fill="none" stroke="#14213d" stroke-width="3"/><path d="M26 90 14 110" stroke="#14213d" stroke-width="5" stroke-linecap="round"/></svg>
+ <h2 data-es="Bitácora">Logbook</h2>
+ <p class="lead" data-es="Apuntes desde el campo.">Notes from the field.</p>
+ <div class="log"><article class="big"><h3 data-es="Probar siempre, y automatizarlo">Test every time, and automate it</h3><div><p data-es="Las pruebas son esenciales. Todo desarrollo debe pasar por rondas de pruebas, y si se pueden automatizar, mejor.">Testing is essential. Every development should go through rounds of testing, and if they can be automated, even better.</p><p data-es="En un flujo de trabajo de IA, las pruebas sacaron a la luz lo que ningún documento nos había dicho. Las respuestas llegaban con valores adicionales que nuestras reglas deterministas no esperaban. Además, las personas hacían verificaciones adicionales a mano que nadie había documentado, así que la IA nunca había recibido instrucciones con ellas en mente.">On one AI workflow, testing surfaced what no document had told us. Responses came back with extra values our deterministic rules did not expect. People were also doing additional checks by hand that nobody had written down, so the AI had never been prompted with them in mind.</p><p data-es="Hicimos rondas de QA con el equipo de operaciones del cliente, en un ir y venir constante, compartiendo el progreso en una hoja de Excel centralizada. Si esos casos hubieran llegado a producción, habría personas afectadas por retrasos.">We ran QA rounds with the client’s operations team, going back and forth and sharing progress in one central Excel sheet. Had those cases reached production, people could have been affected by delays.</p><p data-es="Hoy, cuatro de los cinco flujos de trabajo están automatizados.">Today, four of the five workflows are automated.</p></div></article><article><h3 data-es="Las destrezas con la gente marcan la diferencia">People skills set engineers apart</h3><p data-es="En el campo aprendí el valor de tener tanto destrezas con la gente como destrezas de ingeniería. Ahora, en la era de la IA, las destrezas con la gente son las que marcan la diferencia en la ingeniería.">In the field I learned the value of having both people skills and engineering skills. Now, in the era of AI, the people skills are what set an engineer apart.</p></article><article><h3 data-es="Empoderar a la próxima tripulación">Empower the next crew</h3><p data-es="Después de leer Las 21 leyes irrefutables del liderazgo, de John C. Maxwell, la que más se me quedó fue la ley del empoderamiento. Compartir conocimiento es parte de la ingeniería, pero empoderar de verdad a la nueva generación es lo que nos mantiene creciendo en esta era de la IA.">After reading The 21 Irrefutable Laws of Leadership by John C. Maxwell, the law that stuck with me was the Law of Empowerment. Sharing knowledge is part of being an engineer, but truly empowering newer engineers is what keeps us all growing in this era of AI.</p></article></div></div></section>
+
+<section id="crew" class="band"><div class="wrap"><div><h2 data-es="¿Quieres la historia detrás de una solución?">Want the story behind a build?</h2><p class="lead" data-es="Pregúntame cómo se construyó cualquiera de estas soluciones, o cuéntame en qué estás trabajando. Soy de Puerto Rico, con sangre salvadoreña, y trabajo desde San Juan.">Ask me how any of this was built, or tell me what you’re working on. I’m Puerto Rican with Salvadoran blood, based in San Juan.</p>
+ <p class="mail">telemacolab13@gmail.com</p><div class="acts"><button class="btn" id="copy" type="button" data-es="Copiar correo">Copy email</button><a class="btn w" href="https://www.linkedin.com/in/luis-telemaco-b45b0a148" data-es="Abrir LinkedIn">Open LinkedIn</a></div></div>
+ <div class="den"><b class="sfx" id="puru" aria-hidden="true">PURU PURU PURU</b><svg viewBox="0 0 320 250" aria-hidden="true">
+<ellipse cx="160" cy="236" rx="146" ry="11" fill="#14213d" opacity=".25"/>
+<circle cx="200" cy="128" r="84" fill="#5cc0dc" stroke="#14213d" stroke-width="6"/><path d="M200 44a84 84 0 0 1 0 168c44-34 48-128 0-168z" fill="#2f93b5"/>
+<path d="M200 130c-8-16 16-26 26-8 12 22-16 46-42 30-30-20-22-70 18-78 46-8 78 40 56 80" fill="none" stroke="#14213d" stroke-width="6" stroke-linecap="round"/>
+<path d="M132 70c-10-30 6-50 28-44l10 14c20-8 44-8 62 0l10-14c22-6 38 14 28 44l-26 8-8-18c-22-8-48-8-70 0l-8 18z" fill="#14213d"/><path d="M146 62c-4-14 2-24 10-24M258 62c4-14-2-24-10-24" stroke="#ffcb2d" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M60 178 48 116M96 174l8-64" stroke="#14213d" stroke-width="22" stroke-linecap="round"/>
+<path d="M20 216c0-28 22-46 52-48 72-6 172-2 216 20 26 14 22 44-6 46-82 8-182 8-242 0-12-2-20-8-20-18z" fill="#ffe2b8" stroke="#14213d" stroke-width="6" stroke-linejoin="round"/>
+<path d="M60 178 48 116M96 174l8-64" stroke="#ffe2b8" stroke-width="11" stroke-linecap="round"/>
+<g stroke="#14213d" stroke-width="5"><circle cx="46" cy="100" r="22" fill="#fff"/><circle cx="106" cy="96" r="22" fill="#fff"/></g><circle cx="50" cy="108" r="7" fill="#14213d"/><circle cx="110" cy="104" r="7" fill="#14213d"/>
+<path d="M24 100a22 22 0 0 1 44 0zM84 96a22 22 0 0 1 44 0z" fill="#f3c58f" stroke="#14213d" stroke-width="5" stroke-linejoin="round"/>
+<path d="M46 204q22 14 46 0" fill="none" stroke="#14213d" stroke-width="5" stroke-linecap="round"/></svg></div></div></section>
+</main>
+
+<main id="quick" hidden></main>
+<footer><div class="wrap"><span>Luis E. Telemaco Márquez, San Juan, Puerto Rico</span><span data-es="Arte original inspirado en One Piece. Sin afiliación con sus creadores.">Original artwork inspired by One Piece. Not affiliated with its creators.</span></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i), still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// Language: saved choice, else the browser's. T picks the string for the current one.
+let L='';try{L=localStorage.getItem('lang')||''}catch{}
+if(L!=='en'&&L!=='es')L=(navigator.language||'').startsWith('es')?'es':'en';
+const T=(en,es)=>L==='es'?es:en;
+const loot=()=>[
+ ['ai-workflow','3×',T('faster operations, measured by the client','operaciones más rápidas, medido por el cliente'),T('End-to-end AI workflow','Flujo de trabajo de IA de principio a fin'),
+  T('I designed and built the full workflow, including fallbacks for cases outside what the AI was scoped to handle.','Diseñé y construí el flujo completo, con mecanismos de respaldo para los casos fuera del alcance definido para la IA.'),
+  T('The client could take on more load than in previous years, with a clearer view of operations.','El cliente pudo manejar más carga que en años anteriores, con una visión más clara de sus operaciones.'),T('AI workflow design, fallback handling','Diseño de flujos de IA, manejo de respaldos')],
+ ['documents','4×',T('faster analysis for the client','análisis más rápido para el cliente'),T('Document automation','Automatización de documentos'),
+  T('An automation solution that pairs Azure Document Intelligence with Azure OpenAI.','Una solución de automatización que combina Azure Document Intelligence con Azure OpenAI.'),
+  T('Analysis that could have taken a month took one week.','Un análisis que pudo haber tomado un mes tomó una semana.'),'Azure Document Intelligence, Azure OpenAI'],
+ ['code-graph','50,000+',T('nodes in the generated graphs','nodos en los grafos generados'),T('Code-intelligence tool','Herramienta de inteligencia de código'),
+  T('It parses C# and Python codebases into syntax trees, then maps them as a knowledge graph.','Convierte bases de código en C# y Python en árboles de sintaxis y luego las traza como un grafo de conocimiento.'),
+  T('One graph traces a codebase and its dependencies from top to bottom.','Un solo grafo recorre una base de código y sus dependencias de arriba abajo.'),'Neo4j, tree-sitter, C#, Python'],
+ ['security','100+',T('issues found across about 20 repositories','problemas encontrados en unos 20 repositorios'),T('Repository security analysis','Análisis de seguridad de repositorios'),
+  T('It scans an organization’s repositories for insecure code (SAST), risky dependencies (SCA) and exposed secrets.','Escanea los repositorios de una organización en busca de código inseguro (SAST), dependencias riesgosas (SCA) y secretos expuestos.'),
+  T('The most serious ones were fixed. Findings sit in one place, with tracking that shows which repositories are covered.','Los más graves se corrigieron. Los hallazgos quedan en un solo lugar, con un registro de qué repositorios están cubiertos.'),T('SAST, SCA, secret scanning','SAST, SCA, detección de secretos')]];
+const drawLoot=()=>{$('loot').innerHTML=loot().map(([id,n,c,h,b,r,t])=>`<article id="${id}"><p class="n">${n}</p><p class="cap">${c}</p><h3>${h}</h3><p>${b}</p><p>${r}</p><p class="t">${t}</p>${id==='ai-workflow'?`<a href="#case">${T('Read the full story','Leer la historia completa')}</a>`:''}</article>`).join('')};
+
+const art={
+uni:'<use href="#palm" x="42" y="76" width="80" height="120"/><path d="M120 116h130v74H120z" fill="#fff3da"/><path d="M216 116h34v74h-34z" fill="#dcc79c"/><path d="M110 118l75-42 75 42z" fill="#d92b2b"/><path d="M185 76l75 42h-42z" fill="#a51e1e"/><path d="M136 126v62M160 126v62M210 126v62M234 126v62" stroke="#c8ad78" stroke-width="9"/><path d="M174 150h22v40h-22z" fill="#14213d"/><path d="M168 32h34v52h-34z" fill="#fff3da"/><path d="M162 34l23-24 23 24z" fill="#d92b2b"/><circle cx="185" cy="54" r="11" fill="#fff" stroke="#14213d" stroke-width="4"/><path d="M185 47v7h6" fill="none" stroke="#14213d" stroke-width="3"/><use href="#palm" x="250" y="96" width="70" height="104"/><g id="owl"><circle cx="246" cy="98" r="24" fill="#0000"/><ellipse cx="246" cy="100" rx="11" ry="14" fill="#a98b5d" stroke="#14213d" stroke-width="3"/><path d="M237 87l3 6M255 87l-3 6" stroke="#14213d" stroke-width="3" stroke-linecap="round"/><g fill="#fff" stroke="#14213d" stroke-width="2"><circle cx="241.500" cy="96" r="4.500"/><circle cx="250.500" cy="96" r="4.500"/></g><path d="M246 99l-2.500 4h5z" fill="#f0b429"/></g>',
+cdi:'<path d="M96 104h150v88H96z" fill="#f2f6ff"/><path d="M208 104h38v88h-38z" fill="#bccbe6"/><path d="M86 106l20-34h130l22 34z" fill="#ff8a3c"/><path d="M116 118h108v36H116z" fill="#fff" stroke="#14213d" stroke-width="4"/><path d="M126 124v24M133 124v24M144 124v24M150 124v24M161 124v24M172 124v24M178 124v24M190 124v24M197 124v24M212 124v24" stroke="#14213d" stroke-width="4"/><path d="M150 162h34v30h-34z" fill="#14213d"/><path d="M286 196V60M286 66h-62M286 90l-34-24M232 66v22" stroke="#7c3a1c" stroke-width="8" fill="none"/><path d="M216 88h32v24h-32z" fill="#ffcb2d" stroke="#14213d" stroke-width="3"/><g fill="#c9702d" stroke="#5d2c16" stroke-width="4"><path d="M254 170h32v30h-32zM288 172h28v26h-28zM266 142h30v28h-30z"/></g><use href="#palm" x="32" y="96" width="64" height="98"/>',
+sat:'<path d="M112 126h96v66h-96z" fill="#f5f0ff"/><path d="M178 126h30v66h-30z" fill="#c9bfe8"/><path d="M106 128c0-36 24-58 54-58s54 22 54 58z" fill="#7a5bd0"/><path d="M178 73c22 8 36 28 36 55h-28c4-22 2-40-8-55z" fill="#5639a6"/><path d="M150 72l20-2 8 58h-20z" fill="#14213d"/><path d="M160 100l54-62 14 12-54 62z" fill="#ffcb2d" stroke="#14213d" stroke-width="4"/><path d="M146 160h26v32h-26z" fill="#14213d"/><path d="M262 192l12-44 14 44z" fill="#8995b0"/><path d="M238 110c-2 34 30 54 62 42z" fill="#fff" stroke="#14213d" stroke-width="4"/><path d="M268 134l22-24" stroke="#14213d" stroke-width="4"/><circle cx="292" cy="107" r="6" fill="#d92b2b"/><path d="M304 92c8 2 12 6 14 14M306 76c16 4 24 14 28 28" fill="none" stroke="#ffd95c" stroke-width="4" stroke-linecap="round"/><use href="#palm" x="44" y="92" width="66" height="102"/>',
+light:'<path d="M152 192l12-130h42l12 130z" fill="#fff"/><path d="M190 62h16l12 130h-24z" fill="#cfd8ea"/><path d="M161 94h48l3 30h-54zM156 154h58l3 28h-64z" fill="#d92b2b"/><path d="M154 54h62v12h-62z" fill="#14213d"/><path d="M168 28h34v28h-34z" fill="#fff0a6" stroke="#14213d" stroke-width="4"/><path d="M160 30l25-22 25 22z" fill="#d92b2b"/><path d="M204 32l130-26v66L204 52z" fill="#fff0a6" opacity=".45"/><g fill="none" stroke="#8fe3f7" stroke-width="3"><path d="M40 60l44-30 40 34-30 40-54-44M84 30l10 74M124 64l-84-4M94 104l-50 20-4-64"/></g><g fill="#ffcb2d" stroke="#14213d" stroke-width="3"><circle cx="40" cy="60" r="9"/><circle cx="84" cy="30" r="8"/><circle cx="124" cy="64" r="8"/><circle cx="94" cy="104" r="10"/><circle cx="44" cy="124" r="7"/></g><use href="#palm" x="238" y="100" width="66" height="100"/>',
+peak:'<path d="M58 176c14-58 46-98 84-92 18-26 52-28 72-4 40-14 74 30 88 96z" fill="#2c8a55"/><path d="M214 80c40-14 74 30 88 96h-60c8-40-4-74-28-96z" fill="#1f6e45"/><path d="M142 84c-10 22-12 44-8 70M214 80c8 24 8 46 2 70" stroke="#1f6e45" stroke-width="4" fill="none" stroke-linecap="round"/><ellipse cx="180" cy="160" rx="100" ry="31" fill="#b9966a"/><ellipse cx="180" cy="162" rx="94" ry="27" fill="#2a8fd0"/><path d="M96 158c40-16 130-16 168 0-40-8-128-8-168 0z" fill="#1b6fb0"/><path d="M118 168h34M196 176h44M150 180h22M226 164h20" stroke="#bfe9fb" stroke-width="3" stroke-linecap="round"/><path d="M160 160c2-9 14-11 20-3 4-4 12-2 12 4z" fill="#5b4636"/><path d="M164 154c4-5 10-5 14 0z" fill="#36b56a"/><path d="M204 168c2-6 10-7 14-1 3 0 5 1 5 3z" fill="#5b4636"/><path d="M78 176c20 26 60 34 102 34s84-8 104-34c10 12 4 26-10 30-60 12-128 12-186 0-16-4-20-18-10-30z" fill="#36b56a"/><path d="M214 82V16" stroke="#5d2c16" stroke-width="6" stroke-linecap="round"/><path d="M216 16h66c-8 16-6 30 0 46h-66z" fill="#14213d"/><use href="#flag" x="226" y="18" width="42" height="42"/><use href="#palm" x="40" y="112" width="58" height="88"/><use href="#palm" x="266" y="118" width="54" height="82"/>'};
+const uni=()=>T('Polytechnic University of Puerto Rico','Universidad Politécnica de Puerto Rico');
+const jobs=()=>[
+ ['uni','2019 – 2024',T('Computer Engineering degree and STEM tutor','Grado en Ingeniería de Computadoras y tutorías de STEM'),uni(),[
+  T('Bachelor’s in Computer Engineering, summa cum laude, with a 3.92 GPA.','Bachillerato en Ingeniería de Computadoras, summa cum laude, con un promedio de 3.92.'),
+  T('Tutored mathematics, sciences, data structures, databases and programming from Aug 2021 to Feb 2023, improving students’ academic performance.','Ofrecí tutorías de matemáticas, ciencias, estructuras de datos, bases de datos y programación de agosto de 2021 a febrero de 2023, y mejoré el desempeño académico de los estudiantes.')]],
+ ['cdi',T('Mar 2023 – Sep 2023','mar 2023 – sep 2023'),'Junior Software Engineer Intern','CDI Technologies, San Juan',[
+  T('Built front-end and back-end features for web, Android and iOS, including barcode scanning and item search, with AngularJS, React Native and Progress ABL.','Desarrollé funcionalidades de front-end y back-end para web, Android e iOS, incluyendo escaneo de códigos de barras y búsqueda de artículos, con AngularJS, React Native y Progress ABL.'),
+  T('Created Yellowfin dashboards showing clients’ top-selling categories and high-demand products.','Creé dashboards en Yellowfin que muestran las categorías más vendidas y los productos de mayor demanda de los clientes.')]],
+ ['sat',T('Jan 2024 – Jul 2025','ene 2024 – jul 2025'),'Software Development Engineer','Maxar Puerto Rico, San Juan',[
+  T('Refactored a monolithic Spring Boot REST API into microservices, improving performance and readability.','Refactoricé una API REST monolítica en Spring Boot hacia microservicios, mejorando el rendimiento y la legibilidad.'),
+  T('Automated library and dependency upgrades with Python.','Automaticé las actualizaciones de librerías y dependencias con Python.'),
+  T('Built Kibana dashboards that quantified the operational and cost impact of API improvements.','Construí dashboards en Kibana que cuantificaron el impacto operacional y de costos de las mejoras a la API.')]],
+ ['light',T('Jul 2025 – Jul 2026','jul 2025 – jul 2026'),'Forward Deployed Engineer','Xtillion, San Juan',[
+  T('Developed an automation solution with Azure Document Intelligence and Azure OpenAI that turned a month of analysis into a week.','Desarrollé una solución de automatización con Azure Document Intelligence y Azure OpenAI que convirtió un mes de análisis en una semana.'),
+  T('Developed a Neo4j code-intelligence tool that generates knowledge graphs of more than 50,000 nodes.','Desarrollé una herramienta de inteligencia de código con Neo4j que genera grafos de conocimiento de más de 50,000 nodos.'),
+  T('Integrated cloud and AI provider APIs to bring operational cost data together.','Integré las API de proveedores de nube e IA para consolidar los datos de costos operacionales.'),
+  T('Created reusable Terraform templates for Azure and AWS.','Creé plantillas reutilizables de Terraform para Azure y AWS.'),
+  T('Paired SonarQube with AI-assisted analysis to give remediation guidance across C#, Java, JavaScript/TypeScript and Python.','Combiné SonarQube con análisis asistido por IA para ofrecer guías de remediación en C#, Java, JavaScript/TypeScript y Python.'),
+  T('Wrote unit tests for .NET and Python APIs.','Escribí pruebas unitarias para API en .NET y Python.'),
+  T('Aligned goals with stakeholders, trained client staff and documented systems for handover.','Alineé objetivos con las partes interesadas, adiestré al personal del cliente y documenté los sistemas para la entrega.')]],
+ ['peak',T('Jul 2026 – Present','jul 2026 – presente'),'Senior Forward Deployed Engineer','Xtillion, San Juan',[
+  T('Lead multiple projects putting AI into production-grade systems, cutting 21 minutes from a workflow that averages 55.','Lidero varios proyectos que llevan la IA a sistemas de producción, recortando 21 minutos de un flujo de trabajo que promedia 55.'),
+  T('Designed and developed an end-to-end AI workflow that made a client’s operations 3 times faster, with fallbacks for out-of-scope cases.','Diseñé y desarrollé un flujo de trabajo de IA de principio a fin que hizo las operaciones de un cliente 3 veces más rápidas, con respaldos para los casos fuera de alcance.'),
+  T('Developed a security-analysis solution covering SAST, SCA and exposed secrets across about 20 repositories, surfacing 100+ issues and getting the most serious ones fixed.','Desarrollé una solución de análisis de seguridad que cubre SAST, SCA y secretos expuestos en unos 20 repositorios, que detectó más de 100 problemas y logró corregir los más graves.')]]];
+const li=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+// The voyage leaves out bullets already told in the treasure section; Quick view keeps them all.
+const told=/month of analysis|mes de análisis|50,000|3 times faster|3 veces más|SAST/;
+const drawChart=()=>{document.querySelectorAll('.stop').forEach(e=>e.remove());
+ $('chart').insertAdjacentHTML('beforeend',jobs().map(([k,d,r,c,b])=>`<article class="stop" id="isle-${k}"><svg viewBox="0 -8 360 262" aria-hidden="true"><use href="#isle" width="360" height="260"/>${art[k]}</svg><div><p class="d">${d}</p><h3>${r}</h3><p class="co">${c}</p>${li(b.filter(x=>!told.test(x)))}</div></article>`).join(''));
+ $('owl').onclick=()=>myth()};
+
+const shapes=['M100 50c30-22 74-4 72 46-2 46-36 84-72 84s-70-38-72-84c-2-50 42-68 72-46z','M100 38c26 0 30 30 40 52 12 22 32 32 30 58-2 28-34 38-70 38s-68-10-70-38c-2-26 18-36 30-58 10-22 14-52 40-52z','M100 44c46 0 80 26 80 68s-34 72-80 72-80-30-80-72 34-68 80-68z'];
+const sw='M0 0c7-1 10 7 4 11-9 6-20-2-18-13 2-14 19-20 31-12 15 10 14 32-2 42';
+const fruit=(s,a,b,i)=>`<svg viewBox="0 0 200 200" aria-hidden="true"><defs><clipPath id="fc${i}"><path d="${shapes[s]}"/></clipPath><linearGradient id="fg${i}" x2="1" y2="1"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><path d="M100 52c-4-18 4-34 20-36 14-2 18 14 7 17" fill="none" stroke="#1f9d5b" stroke-width="9" stroke-linecap="round"/><path d="M98 46C80 20 54 22 42 34c18 14 36 18 56 12z" fill="#36b56a" stroke="#14213d" stroke-width="4"/><path d="${shapes[s]}" fill="url(#fg${i})"/><g clip-path="url(#fc${i})" fill="none" stroke="#14213d" stroke-opacity=".62" stroke-width="5" stroke-linecap="round">${[[66,90],[122,84],[92,132],[146,134],[48,142],[108,176],[168,96]].map(([x,y],j)=>`<path d="${sw}" transform="translate(${x} ${y}) rotate(${j*53}) scale(1.05)"/>`).join('')}</g><path d="${shapes[s]}" fill="none" stroke="#14213d" stroke-width="5"/><path d="M46 96c2-14 8-22 18-26" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"/></svg>`;
+const drawFruits=()=>{$('fruits').innerHTML=[
+ [0,'#ff9d5c','#d92b2b',T('Think-Think Fruit','Fruta Piensa-Piensa'),'Azure OpenAI, Azure Document Intelligence',T('Adds AI to a process, with a plan for when it is out of its depth.','Añade IA a un proceso, con un plan para cuando el caso la supera.'),'ai-workflow',T('See the AI workflow','Ver el flujo de IA')],
+ [2,'#8fe3f7','#2a86d8',T('Cloud-Cloud Fruit','Fruta Nube-Nube'),'Azure, AWS, Terraform',T('Raises the same infrastructure again and again from reusable templates.','Levanta la misma infraestructura una y otra vez a partir de plantillas reutilizables.'),'isle-light',T('See the Terraform work','Ver el trabajo con Terraform')],
+ [1,'#ffe36b','#f29a1f',T('Tongue-Tongue Fruit','Fruta Lengua-Lengua'),'C#, Java, Python, JavaScript/TypeScript, C++, SQL',T('Speaks the language a client’s codebase already uses.','Habla el lenguaje que ya usa el código del cliente.'),'code-graph',T('See the code graph','Ver el grafo de código')],
+ [0,'#d3a6ff','#7a4bd0',T('Build-Build Fruit','Fruta Arma-Arma'),'.NET, Spring, React.js, Angular, Next.js',T('Shapes services and the screens people use them through.','Da forma a los servicios y a las pantallas con que la gente los usa.'),'isle-sat',T('See the microservices work','Ver el trabajo con microservicios')],
+ [1,'#ff9fc0','#d8437f',T('Scan-Scan Fruit','Fruta Rastrea-Rastrea'),T('SonarQube, SAST, SCA, secret scanning','SonarQube, SAST, SCA, detección de secretos'),T('Spots the leak below the waterline.','Detecta la filtración bajo la línea de flotación.'),'security',T('See the security analysis','Ver el análisis de seguridad')],
+ [2,'#b8ef8a','#2f9e62',T('Talk-Talk Fruit','Fruta Habla-Habla'),T('Stakeholder meetings, staff training, documentation','Reuniones con partes interesadas, adiestramiento de personal, documentación'),T('Gets a whole crew using what was built.','Logra que toda la tripulación use lo que se construyó.'),'code',T('See the client work','Ver el trabajo con clientes')]
+].map(([s,a,b,n,k,p,h,l],i)=>`<article>${fruit(s,a,b,i)}<h3>${n}</h3><p class="k">${k}</p><p class="soft">${p}</p><a href="#${h}">${l}</a></article>`).join('')};
+
+const certs=()=>[['Azure Administrator Associate',T('May 2026 – May 2027','may 2026 – may 2027')],['Azure AI Engineer Associate',T('Aug 2025 – Aug 2027','ago 2025 – ago 2027')],['AWS Certified Cloud Practitioner',T('Apr 2024 – Apr 2027','abr 2024 – abr 2027')]];
+const drawQuick=()=>{$('papers').innerHTML=certs().map(([n,d])=>`<div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 38l-6 24 12-6 6 6 6-6 12 6-6-24z" fill="#2a86d8"/><circle cx="32" cy="26" r="23" fill="#d92b2b"/><circle cx="32" cy="26" r="16" fill="none" stroke="#fff" stroke-width="3"/><path d="M24 26l6 6 11-12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg><p><b>${n}</b>${d}</p></div>`).join('');
+$('quick').innerHTML=`<h1>Luis E. Telemaco Márquez</h1><p><b>Senior Forward Deployed Engineer</b>, San Juan, Puerto Rico</p><p>telemacolab13@gmail.com<br><a href="https://www.linkedin.com/in/luis-telemaco-b45b0a148">linkedin.com/in/luis-telemaco-b45b0a148</a></p>
+<h2>${T('Skills','Destrezas')}</h2><p><b>${T('Languages','Lenguajes')}:</b> C#, Java, Python, JavaScript/TypeScript, C++, SQL</p><p><b>Frameworks:</b> .NET, Spring, React.js, Angular, Next.js</p><p><b>${T('Cloud and infrastructure','Nube e infraestructura')}:</b> Azure, AWS, Terraform</p>
+<h2>${T('Experience','Experiencia')}</h2>${jobs().slice(1).reverse().map(([,d,r,c,b])=>`<div class="r"><h3>${r}, ${c}</h3><span>${d}</span></div>${li(b)}`).join('')}<div class="r"><h3>${T('STEM Tutor','Tutorías de STEM')}, ${uni()}</h3><span>${T('Aug 2021 – Feb 2023','ago 2021 – feb 2023')}</span></div>${li([T('Tutored mathematics, sciences, data structures, databases and programming, improving students’ academic performance.','Ofrecí tutorías de matemáticas, ciencias, estructuras de datos, bases de datos y programación, y mejoré el desempeño académico de los estudiantes.')])}
+<h2>${T('Education','Educación')}</h2><div class="r" style="margin:0"><h3>${T('Bachelor’s in Computer Engineering','Bachillerato en Ingeniería de Computadoras')}, ${uni()}</h3><span>2019 – 2024</span></div><p>${T('Summa cum laude, 3.92 GPA','Summa cum laude, promedio de 3.92')}</p>
+<h2>${T('Certifications','Certificaciones')}</h2>${certs().map(([n,d])=>`<div class="r" style="margin:0"><b>${n}</b><span>${d}</span></div>`).join('')}<a class="btn" href="#top">${T('Back to the voyage','Volver a la travesía')}</a>`};
+
+// Draws everything that has words, in the current language.
+function render(){document.documentElement.lang=L;drawLoot();drawChart();drawFruits();drawQuick();
+ for(const e of document.querySelectorAll('[data-es]')){e.dataset.en??=e.textContent;e.textContent=T(e.dataset.en,e.dataset.es)}
+ for(const e of document.querySelectorAll('[data-es-label]')){e.dataset.enLabel??=e.getAttribute('aria-label');e.setAttribute('aria-label',T(e.dataset.enLabel,e.dataset.esLabel))}
+ $('lang').textContent=T('ES','EN');$('lang').setAttribute('aria-label',T('Ver en español','View in English'))}
+render();
+$('lang').onclick=()=>{L=T('es','en');try{localStorage.setItem('lang',L)}catch{}render();plot();view()};
+
+// Sea route: a curve down the channel; the boat eases toward the middle of the window.
+const chart=$('chart'),p1=$('p1'),p2=$('p2'),boat=$('boat');let H=0,bx=0,by=0,tx=0,ty=0,raf=0;
+function put(a){boat.style.transform=`translate(${bx}px,${by}px) rotate(${a}deg)`;$('dr').setAttribute('height',by)}
+function step(){const dx=tx-bx,dy=ty-by;raf=0;if(Math.abs(dx)+Math.abs(dy)<.5){bx=tx;by=ty;return put(0)}
+ bx+=dx*.14;by+=dy*.14;put(Math.max(-10,Math.min(10,dx*.5+dy*.06)));raf=requestAnimationFrame(step)}
+function sail(snap){ if(!H)return;
+ const y=Math.max(40,Math.min(H-20,innerHeight*.55-chart.getBoundingClientRect().top));
+ let a=0,b=p1.getTotalLength();for(let i=0;i<16;i++){const m=(a+b)/2;p1.getPointAtLength(m).y<y?a=m:b=m}
+ const p=p1.getPointAtLength(a);tx=p.x;ty=p.y;if(snap===true||still){bx=tx;by=ty;put(0)}else if(!raf)raf=requestAnimationFrame(step)}
+function plot(){H=chart.clientHeight;if(!H)return;const W=chart.clientWidth,small=innerWidth<=760;let d='',py=0,px;
+ [...chart.querySelectorAll('.stop')].forEach((s,i)=>{const o=i%2,cx=small?28:o?(W-130)*1.15/2.15+65:(W-130)/2.15+65,x=cx+(small?(o?10:-10):0),y=s.offsetTop+s.offsetHeight/2;
+  if(!i){d=`M${x} 0L${x} ${y}`}else{const m=(py+y)/2;d+=`C${px} ${m} ${x} ${m} ${x} ${y}`}px=x;py=y});d+=`L${px} ${H}`;
+ p1.setAttribute('d',d);p2.setAttribute('d',d);sail(true)}
+new ResizeObserver(plot).observe(chart);let tick=0;
+addEventListener('scroll',()=>{if(!tick)tick=requestAnimationFrame(()=>{tick=0;sail()})},{passive:true});
+
+function view(){const q=location.hash==='#quick-view',was=!$('quick').hidden;$('quick').hidden=!q;$('adventure').hidden=q;$('qv').textContent=q?T('Full voyage','Travesía completa'):T('Quick view','Vista rápida');$('qv').href=q?'#top':'#quick-view';
+ if(q)scrollTo({top:0,behavior:'instant'});else if(was){plot();document.querySelector(location.hash||'#top')?.scrollIntoView({behavior:'instant'})}}
+addEventListener('hashchange',view);view();
+
+// Manga sound effect: pop in, hold, fade.
+const sfx=(el,r=8)=>el.animate(still?[{opacity:0},{opacity:1,offset:.15},{opacity:1,offset:.8},{opacity:0}]:[{opacity:0,transform:`rotate(${r}deg) scale(.2)`},{opacity:1,transform:`rotate(${r}deg) scale(1.3)`,offset:.12},{opacity:1,transform:`rotate(${r-3}deg) scale(1)`,offset:.22},{opacity:1,transform:`rotate(${r}deg) scale(1.03)`,offset:.8},{opacity:0,transform:`rotate(${r}deg) scale(1.1)`}],{duration:1300});
+let busy=0;
+$('fire').onclick=()=>{if(busy)return;busy=1;setTimeout(()=>busy=0,1400);sfx($('boom'),-8);if(still)return;
+ const u=$('rk').clientWidth/560,X=190*u,T=900;
+ $('rk').animate([{transform:'none'},{transform:`translateX(${-14*u}px) rotate(-2.5deg)`,offset:.18},{transform:'none'}],{duration:520,easing:'ease-out'});
+ $('flash').animate([{opacity:1,transform:'scale(.2)'},{opacity:1,transform:'scale(1.2) rotate(20deg)',offset:.5},{opacity:0,transform:'scale(.6) rotate(30deg)'}],{duration:220});
+ document.querySelectorAll('.puff').forEach((p,i)=>p.animate([{opacity:.95,transform:'scale(.3)'},{opacity:0,transform:`translate(${(26+i*16)*u}px,${(-18-i*14)*u}px) scale(${1.3+i*.4})`}],{duration:700+i*120,delay:60+i*70,easing:'ease-out'}));
+ $('ball').animate([{opacity:1,transform:'translateX(0)'},{opacity:1,transform:`translateX(${X}px)`}],{duration:T,delay:40});
+ $('ball').firstChild.animate([{transform:'translateY(0)',easing:'cubic-bezier(.1,.6,.4,1)'},{transform:`translateY(${-110*u}px)`,offset:.42,easing:'cubic-bezier(.6,0,.9,.5)'},{transform:`translateY(${95*u}px)`}],{duration:T,delay:40});
+ const sp=$('splash');sp.style.translate=`${X}px ${95*u}px`;sp.animate([{opacity:1,transform:'scale(.4,0)'},{opacity:1,transform:'scale(1,1.2)',offset:.4},{opacity:0,transform:'scale(1.3,.2)'}],{duration:520,delay:T+20})};
+
+// Numbers count up the first time they are seen; the final value is already in the HTML.
+const count=el=>{const m=el.textContent.match(/^([\d,]+)(.*)$/);if(!m||still)return;const n=+m[1].replace(/,/g,''),t0=performance.now();
+ const f=t=>{const k=Math.min(1,(t-t0)/900);el.textContent=Math.round(n*(1-(1-k)**3)).toLocaleString('en-US')+m[2];if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){seen.unobserve(e.target);count(e.target)}}),{threshold:.6});
+document.querySelectorAll('.loot .n,.bty').forEach(e=>seen.observe(e));
+if(!still)setTimeout(()=>sfx($('don')),300);
+
+// Easter egg: the true name. Type "telemachus", tap the poster photo three times, or find the owl.
+function myth(){if($('adventure').hidden)return;const far=scrollY>300;document.documentElement.classList.toggle('myth');scrollTo({top:0,behavior:still?'instant':'smooth'});
+ setTimeout(()=>{for(const e of document.querySelectorAll('.poster,.lines')){e.style.animation='none';void e.offsetWidth;e.style.animation=''}setTimeout(()=>sfx($('don')),still?0:300)},far?700:0)}
+let keys='',taps=0,tt=0;
+addEventListener('keydown',e=>{if(e.key.length===1&&(keys=(keys+e.key.toLowerCase()).slice(-10))==='telemachus')myth()});
+document.querySelector('.pic').onclick=()=>{clearTimeout(tt);if(++taps>2){taps=0;myth()}else tt=setTimeout(()=>taps=0,1500)};
+$('owl').onclick=myth;
+
+$('copy').onclick=async()=>{let t=T('Copied','Copiado');try{await navigator.clipboard.writeText('telemacolab13@gmail.com')}catch{t=T('Select the address above','Selecciona la dirección de arriba')}$('copy').textContent=t;setTimeout(()=>$('copy').textContent=T('Copy email','Copiar correo'),2200)};
+}
+</script></body></html>
